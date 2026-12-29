@@ -12,7 +12,6 @@ class Solution:
             node.right, node.left = node.left, node.right
             dfs(node.right)
             dfs(node.left)
-            return
         
         dfs(root)
         return root
